@@ -10383,5 +10383,95 @@
         "tp": 10160,
         "sl": 9280,
         "expected_profit": 6.17
+    },
+    {
+        "date": "12월 01일",
+        "name": "엑스게이트",
+        "symbol": "356680",
+        "buy_price": 19620,
+        "tp": 21180,
+        "sl": 19030,
+        "expected_profit": 7.95
+    },
+    {
+        "date": "12월 01일",
+        "name": "에이엘로봇",
+        "symbol": "471800",
+        "buy_price": 13150,
+        "tp": 14000,
+        "sl": 12750,
+        "expected_profit": 6.46
+    },
+    {
+        "date": "12월 01일",
+        "name": "아이씨티케이",
+        "symbol": "456010",
+        "buy_price": 28500,
+        "tp": 30370,
+        "sl": 27640,
+        "expected_profit": 6.56
+    },
+    {
+        "date": "12월 01일",
+        "name": "빛과전자",
+        "symbol": "069540",
+        "buy_price": 3675,
+        "tp": 3955,
+        "sl": 3565,
+        "expected_profit": 7.62
+    },
+    {
+        "date": "12월 01일",
+        "name": "코스모로보틱스",
+        "symbol": "439960",
+        "buy_price": 6520,
+        "tp": 6970,
+        "sl": 6325,
+        "expected_profit": 6.9
+    },
+    {
+        "date": "12월 01일",
+        "name": "엘리스",
+        "symbol": "0158S0",
+        "buy_price": 59700,
+        "tp": 63880,
+        "sl": 57910,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 01일",
+        "name": "드림시큐리티",
+        "symbol": "203650",
+        "buy_price": 2940,
+        "tp": 3165,
+        "sl": 2850,
+        "expected_profit": 7.65
+    },
+    {
+        "date": "12월 01일",
+        "name": "코세스",
+        "symbol": "089890",
+        "buy_price": 39700,
+        "tp": 42480,
+        "sl": 38510,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 01일",
+        "name": "앤로보틱스",
+        "symbol": "138360",
+        "buy_price": 1587,
+        "tp": 1697,
+        "sl": 1539,
+        "expected_profit": 6.93
+    },
+    {
+        "date": "12월 01일",
+        "name": "한빛레이저",
+        "symbol": "452190",
+        "buy_price": 4735,
+        "tp": 5065,
+        "sl": 4593,
+        "expected_profit": 6.97
     }
 ]

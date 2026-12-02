@@ -10473,5 +10473,95 @@
         "tp": 5065,
         "sl": 4593,
         "expected_profit": 6.97
+    },
+    {
+        "date": "12월 02일",
+        "name": "하나에어로",
+        "symbol": "271160",
+        "buy_price": 6610,
+        "tp": 7072,
+        "sl": 6411,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 02일",
+        "name": "비츠로테크",
+        "symbol": "042370",
+        "buy_price": 9880,
+        "tp": 10571,
+        "sl": 9583,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 02일",
+        "name": "티앤이코리아",
+        "symbol": "0053F0",
+        "buy_price": 20950,
+        "tp": 22416,
+        "sl": 20321,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 02일",
+        "name": "세미파이브",
+        "symbol": "490470",
+        "buy_price": 14080,
+        "tp": 15065,
+        "sl": 13657,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 02일",
+        "name": "KBI메탈",
+        "symbol": "024840",
+        "buy_price": 5090,
+        "tp": 5446,
+        "sl": 4937,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 02일",
+        "name": "마녀공장",
+        "symbol": "439090",
+        "buy_price": 19600,
+        "tp": 20972,
+        "sl": 19012,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 02일",
+        "name": "매드업",
+        "symbol": "0039P0",
+        "buy_price": 10120,
+        "tp": 10828,
+        "sl": 9816,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 02일",
+        "name": "LS머트리얼즈",
+        "symbol": "417200",
+        "buy_price": 10930,
+        "tp": 11695,
+        "sl": 10602,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 02일",
+        "name": "일진파워",
+        "symbol": "094820",
+        "buy_price": 10370,
+        "tp": 11095,
+        "sl": 10058,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 02일",
+        "name": "엠플러스",
+        "symbol": "259630",
+        "buy_price": 8050,
+        "tp": 8613,
+        "sl": 7808,
+        "expected_profit": 6.99
     }
 ]

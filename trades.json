@@ -10653,5 +10653,95 @@
         "tp": 20736,
         "sl": 18798,
         "expected_profit": 7.0
+    },
+    {
+        "date": "12월 09일",
+        "name": "한컴위드",
+        "symbol": "054920",
+        "buy_price": 6560,
+        "tp": 7019,
+        "sl": 6363,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 09일",
+        "name": "이랜시스",
+        "symbol": "264850",
+        "buy_price": 7190,
+        "tp": 7693,
+        "sl": 6974,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 09일",
+        "name": "에스투더블유",
+        "symbol": "488280",
+        "buy_price": 16100,
+        "tp": 17227,
+        "sl": 15617,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 09일",
+        "name": "한국정보통신",
+        "symbol": "025770",
+        "buy_price": 9640,
+        "tp": 10314,
+        "sl": 9350,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 09일",
+        "name": "매드업",
+        "symbol": "0039P0",
+        "buy_price": 10840,
+        "tp": 11598,
+        "sl": 10514,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 09일",
+        "name": "코오롱티슈진",
+        "symbol": "950160",
+        "buy_price": 10200,
+        "tp": 10914,
+        "sl": 9894,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 09일",
+        "name": "KH바텍",
+        "symbol": "060720",
+        "buy_price": 17230,
+        "tp": 18436,
+        "sl": 16713,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 09일",
+        "name": "한국전자인증",
+        "symbol": "041460",
+        "buy_price": 5300,
+        "tp": 5671,
+        "sl": 5141,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 09일",
+        "name": "한컴",
+        "symbol": "030520",
+        "buy_price": 19750,
+        "tp": 21132,
+        "sl": 19157,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 09일",
+        "name": "윈스테크넷",
+        "symbol": "136540",
+        "buy_price": 18670,
+        "tp": 19976,
+        "sl": 18109,
+        "expected_profit": 7.0
     }
 ]

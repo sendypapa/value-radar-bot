@@ -10743,5 +10743,95 @@
         "tp": 19976,
         "sl": 18109,
         "expected_profit": 7.0
+    },
+    {
+        "date": "12월 10일",
+        "name": "한라캐스트",
+        "symbol": "125490",
+        "buy_price": 15050,
+        "tp": 16103,
+        "sl": 14598,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 10일",
+        "name": "한국피아이엠",
+        "symbol": "448900",
+        "buy_price": 70100,
+        "tp": 75007,
+        "sl": 67997,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 10일",
+        "name": "JW신약",
+        "symbol": "067290",
+        "buy_price": 2455,
+        "tp": 2626,
+        "sl": 2381,
+        "expected_profit": 6.97
+    },
+    {
+        "date": "12월 10일",
+        "name": "지아이이노베이션",
+        "symbol": "358570",
+        "buy_price": 9840,
+        "tp": 10528,
+        "sl": 9544,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 10일",
+        "name": "아이티센엔텍",
+        "symbol": "010280",
+        "buy_price": 10760,
+        "tp": 11513,
+        "sl": 10437,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 10일",
+        "name": "씨어스",
+        "symbol": "458870",
+        "buy_price": 17450,
+        "tp": 18671,
+        "sl": 16926,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 10일",
+        "name": "씨메스로보틱스",
+        "symbol": "475400",
+        "buy_price": 26800,
+        "tp": 28676,
+        "sl": 25996,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 10일",
+        "name": "네오오토",
+        "symbol": "212560",
+        "buy_price": 13910,
+        "tp": 14883,
+        "sl": 13492,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 10일",
+        "name": "이엔에프테크놀로지",
+        "symbol": "102710",
+        "buy_price": 45300,
+        "tp": 48471,
+        "sl": 43941,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 10일",
+        "name": "나무가",
+        "symbol": "190510",
+        "buy_price": 20800,
+        "tp": 22256,
+        "sl": 20176,
+        "expected_profit": 7.0
     }
 ]

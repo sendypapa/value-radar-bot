@@ -10923,5 +10923,95 @@
         "tp": 10999,
         "sl": 9971,
         "expected_profit": 6.99
+    },
+    {
+        "date": "12월 14일",
+        "name": "한국전자인증",
+        "symbol": "041460",
+        "buy_price": 6150,
+        "tp": 6580,
+        "sl": 5965,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 14일",
+        "name": "한국정보통신",
+        "symbol": "025770",
+        "buy_price": 12370,
+        "tp": 13235,
+        "sl": 11998,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 14일",
+        "name": "아주IB투자",
+        "symbol": "027360",
+        "buy_price": 3960,
+        "tp": 4237,
+        "sl": 3841,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 14일",
+        "name": "SV인베스트먼트",
+        "symbol": "289080",
+        "buy_price": 3020,
+        "tp": 3231,
+        "sl": 2929,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 14일",
+        "name": "샌즈랩",
+        "symbol": "411080",
+        "buy_price": 10060,
+        "tp": 10764,
+        "sl": 9758,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 14일",
+        "name": "라온시큐어",
+        "symbol": "042510",
+        "buy_price": 28650,
+        "tp": 30655,
+        "sl": 27790,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 14일",
+        "name": "모베이스전자",
+        "symbol": "012860",
+        "buy_price": 2680,
+        "tp": 2867,
+        "sl": 2599,
+        "expected_profit": 6.98
+    },
+    {
+        "date": "12월 14일",
+        "name": "에이디테크놀로지",
+        "symbol": "200710",
+        "buy_price": 17970,
+        "tp": 19227,
+        "sl": 17430,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 14일",
+        "name": "지씨지놈",
+        "symbol": "340450",
+        "buy_price": 12400,
+        "tp": 13268,
+        "sl": 12028,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 14일",
+        "name": "스톤브릿지벤처스",
+        "symbol": "330730",
+        "buy_price": 5540,
+        "tp": 5927,
+        "sl": 5373,
+        "expected_profit": 6.99
     }
 ]

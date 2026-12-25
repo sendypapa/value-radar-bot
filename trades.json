@@ -11193,5 +11193,95 @@
         "tp": 25198,
         "sl": 22843,
         "expected_profit": 7.0
+    },
+    {
+        "date": "12월 25일",
+        "name": "아주IB투자",
+        "symbol": "027360",
+        "buy_price": 5090,
+        "tp": 5446,
+        "sl": 4937,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 25일",
+        "name": "지니언스",
+        "symbol": "263860",
+        "buy_price": 75000,
+        "tp": 80250,
+        "sl": 72750,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 25일",
+        "name": "화신정공",
+        "symbol": "126640",
+        "buy_price": 4260,
+        "tp": 4558,
+        "sl": 4132,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 25일",
+        "name": "아이씨티케이",
+        "symbol": "456010",
+        "buy_price": 32100,
+        "tp": 34347,
+        "sl": 31137,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 25일",
+        "name": "삼표시멘트",
+        "symbol": "038500",
+        "buy_price": 7080,
+        "tp": 7575,
+        "sl": 6867,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 25일",
+        "name": "이글루",
+        "symbol": "067920",
+        "buy_price": 13040,
+        "tp": 13952,
+        "sl": 12648,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 25일",
+        "name": "그린광학",
+        "symbol": "0015G0",
+        "buy_price": 14520,
+        "tp": 15536,
+        "sl": 14084,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 25일",
+        "name": "한라캐스트",
+        "symbol": "125490",
+        "buy_price": 14850,
+        "tp": 15889,
+        "sl": 14404,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 25일",
+        "name": "한국정보인증",
+        "symbol": "053300",
+        "buy_price": 10010,
+        "tp": 10710,
+        "sl": 9709,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 25일",
+        "name": "켄코아에어로스페이스",
+        "symbol": "274090",
+        "buy_price": 10420,
+        "tp": 11149,
+        "sl": 10107,
+        "expected_profit": 7.0
     }
 ]

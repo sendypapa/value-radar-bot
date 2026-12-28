@@ -11283,5 +11283,95 @@
         "tp": 11149,
         "sl": 10107,
         "expected_profit": 7.0
+    },
+    {
+        "date": "12월 28일",
+        "name": "KH바텍",
+        "symbol": "060720",
+        "buy_price": 18970,
+        "tp": 20297,
+        "sl": 18400,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 28일",
+        "name": "마크로젠",
+        "symbol": "038290",
+        "buy_price": 23950,
+        "tp": 25626,
+        "sl": 23231,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 28일",
+        "name": "네오오토",
+        "symbol": "212560",
+        "buy_price": 17700,
+        "tp": 18939,
+        "sl": 17169,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 28일",
+        "name": "아톤",
+        "symbol": "158430",
+        "buy_price": 8550,
+        "tp": 9148,
+        "sl": 8293,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 28일",
+        "name": "엘티씨",
+        "symbol": "170920",
+        "buy_price": 40250,
+        "tp": 43067,
+        "sl": 39042,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 28일",
+        "name": "큐리오시스",
+        "symbol": "494120",
+        "buy_price": 29550,
+        "tp": 31618,
+        "sl": 28663,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 28일",
+        "name": "알멕",
+        "symbol": "354320",
+        "buy_price": 56900,
+        "tp": 60883,
+        "sl": 55193,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 28일",
+        "name": "소마젠",
+        "symbol": "950200",
+        "buy_price": 5230,
+        "tp": 5596,
+        "sl": 5073,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 28일",
+        "name": "클로봇",
+        "symbol": "466100",
+        "buy_price": 25550,
+        "tp": 27338,
+        "sl": 24783,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 28일",
+        "name": "오이솔루션",
+        "symbol": "138080",
+        "buy_price": 28850,
+        "tp": 30869,
+        "sl": 27984,
+        "expected_profit": 7.0
     }
 ]

@@ -11373,5 +11373,95 @@
         "tp": 30869,
         "sl": 27984,
         "expected_profit": 7.0
+    },
+    {
+        "date": "12월 29일",
+        "name": "엑스게이트",
+        "symbol": "356680",
+        "buy_price": 27550,
+        "tp": 29478,
+        "sl": 26723,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 29일",
+        "name": "아주IB투자",
+        "symbol": "027360",
+        "buy_price": 5090,
+        "tp": 5446,
+        "sl": 4937,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 29일",
+        "name": "노타",
+        "symbol": "486990",
+        "buy_price": 23750,
+        "tp": 25412,
+        "sl": 23037,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 29일",
+        "name": "에이엘로봇",
+        "symbol": "471800",
+        "buy_price": 30200,
+        "tp": 32314,
+        "sl": 29294,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 29일",
+        "name": "에스투더블유",
+        "symbol": "488280",
+        "buy_price": 17070,
+        "tp": 18264,
+        "sl": 16557,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 29일",
+        "name": "빅웨이브로보틱스",
+        "symbol": "0035S0",
+        "buy_price": 24900,
+        "tp": 26643,
+        "sl": 24153,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 29일",
+        "name": "GC메디아이",
+        "symbol": "032620",
+        "buy_price": 4570,
+        "tp": 4889,
+        "sl": 4432,
+        "expected_profit": 6.98
+    },
+    {
+        "date": "12월 29일",
+        "name": "바이오니아",
+        "symbol": "064550",
+        "buy_price": 9590,
+        "tp": 10261,
+        "sl": 9302,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 29일",
+        "name": "흥구석유",
+        "symbol": "024060",
+        "buy_price": 10220,
+        "tp": 10935,
+        "sl": 9913,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 29일",
+        "name": "매드업",
+        "symbol": "0039P0",
+        "buy_price": 14840,
+        "tp": 15878,
+        "sl": 14394,
+        "expected_profit": 6.99
     }
 ]

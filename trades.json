@@ -11463,5 +11463,95 @@
         "tp": 15878,
         "sl": 14394,
         "expected_profit": 6.99
+    },
+    {
+        "date": "12월 30일",
+        "name": "지니언스",
+        "symbol": "263860",
+        "buy_price": 86600,
+        "tp": 92662,
+        "sl": 84002,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 30일",
+        "name": "한국정보인증",
+        "symbol": "053300",
+        "buy_price": 10220,
+        "tp": 10935,
+        "sl": 9913,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 30일",
+        "name": "페스카로",
+        "symbol": "0015S0",
+        "buy_price": 15900,
+        "tp": 17013,
+        "sl": 15423,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 30일",
+        "name": "드림시큐리티",
+        "symbol": "203650",
+        "buy_price": 3965,
+        "tp": 4242,
+        "sl": 3846,
+        "expected_profit": 6.99
+    },
+    {
+        "date": "12월 30일",
+        "name": "라온시큐어",
+        "symbol": "042510",
+        "buy_price": 27500,
+        "tp": 29425,
+        "sl": 26675,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 30일",
+        "name": "강원에너지",
+        "symbol": "114190",
+        "buy_price": 10300,
+        "tp": 11021,
+        "sl": 9991,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 30일",
+        "name": "엠로",
+        "symbol": "058970",
+        "buy_price": 19980,
+        "tp": 21378,
+        "sl": 19380,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 30일",
+        "name": "윈스테크넷",
+        "symbol": "136540",
+        "buy_price": 21350,
+        "tp": 22844,
+        "sl": 20709,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 30일",
+        "name": "코나아이",
+        "symbol": "052400",
+        "buy_price": 35100,
+        "tp": 37557,
+        "sl": 34047,
+        "expected_profit": 7.0
+    },
+    {
+        "date": "12월 30일",
+        "name": "샌즈랩",
+        "symbol": "411080",
+        "buy_price": 8520,
+        "tp": 9116,
+        "sl": 8264,
+        "expected_profit": 7.0
     }
 ]
